@@ -147,5 +147,7 @@
     "fwupdErrorNeedsUserAction": "Yenilənməni tamamlamaq üçün istifadəçi əməliyyat icra etməlidir",
     "fwupdErrorAuthExpired": "Giriş məlumatlarının müddəti bitdiyi üçün doğrulama alınmadı",
     "fwupdDeviceFlagVersionCheckRequired": "Versiya yoxlanışı üçün qurğu mikroproqramı tələb olunur",
-    "fwupdDeviceFlagInstallAllReleases": "Bütün təqdim edilmiş buraxılışları quraşdırmaq üçün qurğu tələb olunur"
+    "fwupdDeviceFlagInstallAllReleases": "Bütün təqdim edilmiş buraxılışları quraşdırmaq üçün qurğu tələb olunur",
+    "fwupdDeviceFlagWaitForReplug": "Avadanlıq yenidən taxılmağı gözləyir",
+    "fwupdDeviceFlagWildcardInstall": "Eyni növdə olan bütün avadanlıqlar eyni vaxtda yenilənəcək"
 }
