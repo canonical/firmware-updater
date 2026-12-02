@@ -10,395 +10,401 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get affectsFdeWarningTitle =>
-      'You may lose all your data without recovery keys';
+      'Без клучеви за обновување може да ги изгубите сите податоци';
 
   @override
   String get affectsFdeWarningUbuntuFdeTitle =>
-      'You may lose all your data without your recovery key';
+      'Без клучот за обновување може да ги изгубите сите податоци';
 
   @override
   String get affectsFdeWarningOtherFdeBody =>
-      'Make sure you have recovery keys for all encrypted disks. You might need to enter them on boot after updating firmware.';
+      'Проверете дали имате клучеви за обновување за сите шифрирани дискови. Можеби ќе треба да ги внесете при подигнувањето по ажурирањето на фирмверот.';
 
   @override
   String get affectsFdeWarningUbuntuFdeBody =>
-      'Hardware-backed encryption is enabled on your computer. You may need to enter your recovery key on boot after updating firmware. Make sure you also have recovery keys for any other encrypted disks on this computer.';
+      'На вашиот компјутер е вклучено хардверско шифрирање. Можеби ќе треба да го внесете клучот за обновување при подигнувањето по ажурирањето на фирмверот. Проверете дали имате клучеви за обновување и за сите други шифрирани дискови на овој компјутер.';
 
   @override
   String get affectsFdeWarningBitlockerBody =>
-      'BitLocker is enabled on your computer. Make sure you have recovery keys for all encrypted disks. You might need to enter them on boot after updating firmware.';
+      'На вашиот компјутер е вклучен BitLocker. Проверете дали имате клучеви за обновување за сите шифрирани дискови. Можеби ќе треба да ги внесете при подигнувањето по ажурирањето на фирмверот.';
 
   @override
   String get affectsFdeCheckbox =>
-      'I have recovery keys for all my encrypted drives';
+      'Имам клучеви за обновување за сите мои шифрирани дискови';
 
   @override
-  String get affectsFdeTextFieldLabel => 'Enter your recovery key';
+  String get affectsFdeTextFieldLabel => 'Внесете го клучот за обновување';
 
   @override
-  String get affectsFdeLinkLabel => 'Learn more';
+  String get affectsFdeLinkLabel => 'Дознај повеќе';
 
   @override
   String get affectsFdeIncorrectKey =>
-      'Recovery key does not work, check or replace it in the Security Center';
+      'Клучот за обновување не работи, проверете го или заменете го во Центарот за безбедност';
 
   @override
-  String get allVersions => 'All Versions';
+  String get allVersions => 'Сите верзии';
 
   @override
-  String get appTitle => 'Firmware Updater';
+  String get appTitle => 'Ажурирање на фирмвер';
 
   @override
   String get batteryWarning =>
-      'Warning: some device updates may only be available on external power!';
+      'Предупредување: некои ажурирања за уредите можеби се достапни само со надворешно напојување!';
 
   @override
-  String get checksum => 'Checksum';
+  String get checksum => 'Контролна сума';
 
   @override
-  String get close => 'Close';
+  String get close => 'Затвори';
 
   @override
-  String get cancel => 'Cancel';
+  String get cancel => 'Откажи';
 
   @override
-  String get current => 'Current';
+  String get current => 'Тековна';
 
   @override
   String get deviceUnavailable =>
-      'The device will be unavailable during this action.';
+      'Уредот нема да биде достапен за време на ова дејство.';
 
   @override
-  String get deviceRequest => 'Device request';
+  String get deviceRequest => 'Барање од уредот';
 
   @override
-  String get downgrade => 'Downgrade';
+  String get downgrade => 'Врати постара верзија';
 
   @override
   String downgradeConfirm(String name, String version) {
-    return 'Downgrade <b>$name</b> to version <b>$version</b>?';
+    return 'Да се врати <b>$name</b> на верзијата <b>$version</b>?';
   }
 
   @override
-  String get flags => 'Flags';
+  String get flags => 'Ознаки';
 
   @override
-  String get fwupdDeviceFlagInternal => 'Internal device';
+  String get fwupdDeviceFlagInternal => 'Внатрешен уред';
 
   @override
-  String get fwupdDeviceFlagUpdatable => 'Updatable';
+  String get fwupdDeviceFlagUpdatable => 'Може да се ажурира';
 
   @override
-  String get fwupdDeviceFlagOnlyOffline => 'Update requires a reboot';
+  String get fwupdDeviceFlagOnlyOffline => 'Ажурирањето бара рестартирање';
 
   @override
-  String get fwupdDeviceFlagRequireAc =>
-      'System requires external power source';
+  String get fwupdDeviceFlagRequireAc => 'Системот бара надворешно напојување';
 
   @override
-  String get fwupdDeviceFlagLocked => 'Device is locked';
+  String get fwupdDeviceFlagLocked => 'Уредот е заклучен';
 
   @override
-  String get fwupdDeviceFlagSupported => 'Supported on remote server';
+  String get fwupdDeviceFlagSupported => 'Поддржан на оддалечениот сервер';
 
   @override
-  String get fwupdDeviceFlagNeedsBootloader => 'Requires a bootloader';
+  String get fwupdDeviceFlagNeedsBootloader => 'Бара подигнувач';
 
   @override
-  String get fwupdDeviceFlagRegistered => 'Registered';
+  String get fwupdDeviceFlagRegistered => 'Регистриран';
 
   @override
-  String get fwupdDeviceFlagNeedsReboot => 'Needs a reboot after installation';
+  String get fwupdDeviceFlagNeedsReboot => 'Бара рестартирање по инсталацијата';
 
   @override
   String get fwupdDeviceFlagNeedsShutdown =>
-      'Needs shutdown after installation';
+      'Бара исклучување по инсталацијата';
 
   @override
-  String get fwupdDeviceFlagReported => 'Reported to remote server';
+  String get fwupdDeviceFlagReported => 'Пријавено на оддалечениот сервер';
 
   @override
-  String get fwupdDeviceFlagNotified => 'User has been notified';
+  String get fwupdDeviceFlagNotified => 'Корисникот е известен';
 
   @override
   String get fwupdDeviceFlagInstallParentFirst =>
-      'Install to parent device first';
+      'Најпрво инсталирај на матичниот уред';
 
   @override
-  String get fwupdDeviceFlagIsBootloader => 'Is in bootloader mode';
+  String get fwupdDeviceFlagIsBootloader => 'Во режим на подигнувач';
 
   @override
   String get fwupdDeviceFlagWaitForReplug =>
-      'Hardware is waiting to be replugged';
+      'Хардверот чека повторно да се приклучи';
 
   @override
   String get fwupdDeviceFlagIgnoreValidation =>
-      'Ignore validation safety checks';
+      'Игнорирај ги безбедносните проверки за валидација';
 
   @override
-  String get fwupdDeviceFlagTrusted => 'Trusted';
+  String get fwupdDeviceFlagTrusted => 'Доверлив';
 
   @override
-  String get fwupdDeviceFlagNeedsActivation => 'Device update needs activation';
+  String get fwupdDeviceFlagNeedsActivation =>
+      'Ажурирањето на уредот бара активирање';
 
   @override
   String get fwupdDeviceFlagWillDisappear =>
-      'Device will not re-appear after update completes';
+      'Уредот нема повторно да се појави по ажурирањето';
 
   @override
   String get fwupdDeviceFlagCanVerify =>
-      'Cryptographic hash verification is available';
+      'Достапна е проверка со криптографски хеш';
 
   @override
-  String get fwupdDeviceFlagDualImage => 'Device stages updates';
+  String get fwupdDeviceFlagDualImage =>
+      'Уредот ги подготвува ажурирањата однапред';
 
   @override
-  String get fwupdDeviceFlagSelfRecovery => 'Device can recover flash failures';
+  String get fwupdDeviceFlagSelfRecovery =>
+      'Уредот може да се опорави од неуспешно запишување на флеш-меморијата';
 
   @override
   String get fwupdDeviceFlagUsableDuringUpdate =>
-      'Device is usable for the duration of the update';
+      'Уредот може да се користи за време на ажурирањето';
 
   @override
   String get fwupdDeviceFlagVersionCheckRequired =>
-      'Device firmware is required to have a version check';
+      'Фирмверот на уредот мора да има проверка на верзијата';
 
   @override
   String get fwupdDeviceFlagInstallAllReleases =>
-      'Device is required to install all provided releases';
+      'Уредот мора да ги инсталира сите понудени изданија';
 
   @override
   String get fwupdDeviceFlagHasMultipleBranches =>
-      'Device supports switching to a different branch of firmware';
+      'Уредот поддржува префрлање на друга гранка на фирмвер';
 
   @override
   String get fwupdDeviceFlagBackupBeforeInstall =>
-      'Device will backup firmware before installing';
+      'Уредот ќе направи резервна копија на фирмверот пред инсталирањето';
 
   @override
   String get fwupdDeviceFlagWildcardInstall =>
-      'All devices of the same type will be updated at the same time';
+      'Сите уреди од ист тип ќе се ажурираат истовремено';
 
   @override
   String get fwupdDeviceFlagOnlyVersionUpgrade =>
-      'Only version upgrades are allowed';
+      'Дозволени се само надградби на верзијата';
 
   @override
-  String get fwupdDeviceFlagUnreachable => 'Device is unreachable';
+  String get fwupdDeviceFlagUnreachable => 'Уредот е недостапен';
 
   @override
   String get fwupdDeviceFlagAffectsFde =>
-      'Full disk encryption secrets may be invalidated when updating';
+      'Тајните за шифрирање на целиот диск може да станат неважечки при ажурирањето';
 
   @override
-  String get fwupdDeviceFlagEndOfLife => 'End of life';
+  String get fwupdDeviceFlagEndOfLife => 'Крај на поддршката';
 
   @override
-  String get fwupdDeviceFlagSignedPayload => 'Signed Payload';
+  String get fwupdDeviceFlagSignedPayload => 'Потпишана содржина';
 
   @override
-  String get fwupdDeviceFlagUnsignedPayload => 'Unsigned Payload';
+  String get fwupdDeviceFlagUnsignedPayload => 'Непотпишана содржина';
 
   @override
-  String get fwupdErrorInternal => 'Internal error';
+  String get fwupdErrorInternal => 'Внатрешна грешка';
 
   @override
-  String get fwupdErrorVersionNewer => 'Installed newer firmware version';
+  String get fwupdErrorVersionNewer =>
+      'Инсталирана е понова верзија на фирмверот';
 
   @override
-  String get fwupdErrorVersionSame => 'Installed same firmware version';
+  String get fwupdErrorVersionSame =>
+      'Инсталирана е истата верзија на фирмверот';
 
   @override
-  String get fwupdErrorAlreadyPending => 'Already set to be installed offline';
+  String get fwupdErrorAlreadyPending =>
+      'Веќе е закажано за инсталирање офлајн';
 
   @override
-  String get fwupdErrorAuthFailed => 'Failed to get authentication';
+  String get fwupdErrorAuthFailed => 'Автентикацијата не успеа';
 
   @override
-  String get fwupdErrorRead => 'Failed to read from device';
+  String get fwupdErrorRead => 'Читањето од уредот не успеа';
 
   @override
-  String get fwupdErrorWrite => 'Failed to write to the device';
+  String get fwupdErrorWrite => 'Запишувањето на уредот не успеа';
 
   @override
-  String get fwupdErrorInvalidFile => 'Invalid file format';
+  String get fwupdErrorInvalidFile => 'Неважечки формат на датотека';
 
   @override
-  String get fwupdErrorNotFound => 'No matching device exists';
+  String get fwupdErrorNotFound => 'Не постои соодветен уред';
 
   @override
-  String get fwupdErrorNothingToDo => 'Nothing to do';
+  String get fwupdErrorNothingToDo => 'Нема што да се направи';
 
   @override
-  String get fwupdErrorNotSupported => 'Action was not possible';
+  String get fwupdErrorNotSupported => 'Дејството не беше можно';
 
   @override
-  String get fwupdErrorSignatureInvalid => 'Signature was invalid';
+  String get fwupdErrorSignatureInvalid => 'Потписот е неважечки';
 
   @override
-  String get fwupdErrorAcPowerRequired => 'AC power was required';
+  String get fwupdErrorAcPowerRequired => 'Потребно е напојување од струја';
 
   @override
-  String get fwupdErrorPermissionDenied => 'Permission was denied';
+  String get fwupdErrorPermissionDenied => 'Дозволата е одбиена';
 
   @override
   String get fwupdErrorBrokenSystem =>
-      'User has configured their system in a broken way';
+      'Корисникот го конфигурирал системот неисправно';
 
   @override
   String get fwupdErrorBatteryLevelTooLow =>
-      'The system battery level is too low';
+      'Нивото на батеријата на системот е прениско';
 
   @override
   String get fwupdErrorNeedsUserAction =>
-      'User needs to do an action to complete the update';
+      'Корисникот треба да преземе дејство за да заврши ажурирањето';
 
   @override
   String get fwupdErrorAuthExpired =>
-      'Failed to get auth as credentials have expired';
+      'Автентикацијата не успеа бидејќи акредитивите истекоа';
 
   @override
-  String get fwupdErrorUnknown => 'Unknown error';
+  String get fwupdErrorUnknown => 'Непозната грешка';
 
   @override
-  String get fwupdStatusUnknown => 'Unknown state';
+  String get fwupdStatusUnknown => 'Непозната состојба';
 
   @override
-  String get fwupdStatusIdle => 'Idle';
+  String get fwupdStatusIdle => 'Неактивно';
 
   @override
-  String get fwupdStatusLoading => 'Loading a resource';
+  String get fwupdStatusLoading => 'Вчитувам ресурс';
 
   @override
-  String get fwupdStatusDecompressing => 'Decompressing firmware';
+  String get fwupdStatusDecompressing => 'Го распакувам фирмверот';
 
   @override
-  String get fwupdStatusDeviceRestart => 'Restarting the device';
+  String get fwupdStatusDeviceRestart => 'Го рестартирам уредот';
 
   @override
-  String get fwupdStatusDeviceWrite => 'Writing to a device';
+  String get fwupdStatusDeviceWrite => 'Запишувам на уред';
 
   @override
-  String get fwupdStatusDeviceVerify => 'Verifying (reading) a device';
+  String get fwupdStatusDeviceVerify => 'Проверувам (читам) уред';
 
   @override
-  String get fwupdStatusScheduling => 'Scheduling an offline update';
+  String get fwupdStatusScheduling => 'Закажувам офлајн ажурирање';
 
   @override
-  String get fwupdStatusDownloading => 'A file is downloading';
+  String get fwupdStatusDownloading => 'Се презема датотека';
 
   @override
-  String get fwupdStatusDeviceRead => 'Reading from a device';
+  String get fwupdStatusDeviceRead => 'Читам од уред';
 
   @override
-  String get fwupdStatusDeviceErase => 'Erasing a device';
+  String get fwupdStatusDeviceErase => 'Бришам уред';
 
   @override
-  String get fwupdStatusWaitingForAuth => 'Waiting for authentication';
+  String get fwupdStatusWaitingForAuth => 'Чекам автентикација';
 
   @override
-  String get fwupdStatusDeviceBusy => 'The device is busy';
+  String get fwupdStatusDeviceBusy => 'Уредот е зафатен';
 
   @override
-  String get fwupdStatusShutdown => 'The daemon is shutting down';
+  String get fwupdStatusShutdown => 'Демонот се исклучува';
 
   @override
-  String get guid => 'GUIDs';
+  String get guid => 'GUID-и';
 
   @override
-  String get installError => 'Failed to install firmware!';
+  String get installError => 'Инсталирањето на фирмверот не успеа!';
 
   @override
-  String get noDevicesFound => 'No devices found';
+  String get noDevicesFound => 'Не се пронајдени уреди';
 
   @override
-  String get ok => 'OK';
+  String get ok => 'Во ред';
 
   @override
-  String get olderVersions => 'Older Versions';
+  String get olderVersions => 'Постари верзии';
 
   @override
-  String get rebootLater => 'Restart later';
+  String get rebootLater => 'Рестартирај подоцна';
 
   @override
-  String get rebootNow => 'Restart now';
+  String get rebootNow => 'Рестартирај сега';
 
   @override
   String get rebootConfirmMessage =>
-      'You must restart your device to complete the update. Make sure your device is plugged in or fully charged. Save your files before you restart to avoid losing data.';
+      'Мора да го рестартирате уредот за да заврши ажурирањето. Проверете дали уредот е приклучен на струја или целосно наполнет. Зачувајте ги датотеките пред рестартирањето за да не изгубите податоци.';
 
   @override
-  String get rebootConfirmTitle => 'Restart to complete this update';
+  String get rebootConfirmTitle => 'Рестартирајте за да заврши ажурирањето';
 
   @override
-  String get reinstall => 'Reinstall';
+  String get reinstall => 'Инсталирај повторно';
 
   @override
   String reinstallConfirm(String name, String current) {
-    return 'Reinstall <b>$name</b> version <b>$current</b>?';
+    return 'Повторно да се инсталира <b>$name</b>, верзија <b>$current</b>?';
   }
 
   @override
-  String get showReleases => 'Show Releases';
+  String get showReleases => 'Прикажи изданија';
 
   @override
-  String get showUpdates => 'Show Updates';
+  String get showUpdates => 'Прикажи ажурирања';
 
   @override
-  String get update => 'Update';
+  String get update => 'Ажурирај';
 
   @override
-  String get updateAvailable => 'Update available';
+  String get updateAvailable => 'Достапно е ажурирање';
 
   @override
-  String get updateChecksums => 'Update Checksums';
+  String get updateChecksums => 'Ажурирај контролни суми';
 
   @override
   String updateChecksumsConfirm(String name) {
-    return 'Update device checksums of <b>$name</b>?';
+    return 'Да се ажурираат контролните суми на уредот <b>$name</b>?';
   }
 
   @override
   String get updateChecksumsInfo =>
-      'This will record the current cryptographic hashes as verified.';
+      'Ова ќе ги запише тековните криптографски хешови како проверени.';
 
   @override
-  String get updateChecksumsSuccess => 'Checksums updated';
+  String get updateChecksumsSuccess => 'Контролните суми се ажурирани';
 
   @override
-  String get updateChecksumsError => 'Failed to update checksums!';
+  String get updateChecksumsError =>
+      'Ажурирањето на контролните суми не успеа!';
 
   @override
-  String get updateToLatest => 'Update to Latest';
+  String get updateToLatest => 'Ажурирај на најновата';
 
   @override
   String updateConfirm(String name, String version) {
-    return 'Update <b>$name</b> to version <b>$version</b>?';
+    return 'Да се ажурира <b>$name</b> на верзијата <b>$version</b>?';
   }
 
   @override
-  String get vendor => 'Vendor';
+  String get vendor => 'Производител';
 
   @override
-  String get verifyFirmware => 'Verify Firmware';
+  String get verifyFirmware => 'Провери фирмвер';
 
   @override
-  String get verifyFirmwareSuccess => 'Firmware verified';
+  String get verifyFirmwareSuccess => 'Фирмверот е проверен';
 
   @override
-  String get verifyFirmwareError => 'Failed to verify firmware!';
+  String get verifyFirmwareError => 'Проверката на фирмверот не успеа!';
 
   @override
   String verifyFirmwareConfirm(String name) {
-    return 'Verify firmware checksums of $name?';
+    return 'Да се проверат контролните суми на фирмверот на $name?';
   }
 
   @override
-  String get currentVersion => 'Current Version';
+  String get currentVersion => 'Тековна верзија';
 
   @override
-  String get minVersion => 'Minimum Version';
+  String get minVersion => 'Минимална верзија';
 
   @override
-  String get latestVersion => 'Latest Version';
+  String get latestVersion => 'Најнова верзија';
 }
