@@ -1,3 +1,165 @@
 {
-  "@@locale": "mk"
+    "@@locale": "mk",
+    "allVersions": "Сите верзии",
+    "appTitle": "Ажурирање на фирмвер",
+    "batteryWarning": "Предупредување: некои ажурирања за уредите можеби се достапни само со надворешно напојување!",
+    "checksum": "Контролна сума",
+    "close": "Затвори",
+    "cancel": "Откажи",
+    "current": "Тековна",
+    "deviceUnavailable": "Уредот нема да биде достапен за време на ова дејство.",
+    "deviceRequest": "Барање од уредот",
+    "downgrade": "Врати постара верзија",
+    "downgradeConfirm": "Да се врати <b>{name}</b> на верзијата <b>{version}</b>?",
+    "@downgradeConfirm": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            },
+            "version": {
+                "type": "String"
+            }
+        }
+    },
+    "flags": "Ознаки",
+    "fwupdDeviceFlagInternal": "Внатрешен уред",
+    "fwupdDeviceFlagUpdatable": "Може да се ажурира",
+    "fwupdDeviceFlagOnlyOffline": "Ажурирањето бара рестартирање",
+    "fwupdDeviceFlagRequireAc": "Системот бара надворешно напојување",
+    "fwupdDeviceFlagLocked": "Уредот е заклучен",
+    "fwupdDeviceFlagSupported": "Поддржан на оддалечениот сервер",
+    "fwupdDeviceFlagNeedsBootloader": "Бара подигнувач",
+    "fwupdDeviceFlagRegistered": "Регистриран",
+    "fwupdDeviceFlagNeedsReboot": "Бара рестартирање по инсталацијата",
+    "fwupdDeviceFlagNeedsShutdown": "Бара исклучување по инсталацијата",
+    "fwupdDeviceFlagReported": "Пријавено на оддалечениот сервер",
+    "fwupdDeviceFlagNotified": "Корисникот е известен",
+    "fwupdDeviceFlagInstallParentFirst": "Најпрво инсталирај на матичниот уред",
+    "fwupdDeviceFlagIsBootloader": "Во режим на подигнувач",
+    "fwupdDeviceFlagWaitForReplug": "Хардверот чека повторно да се приклучи",
+    "fwupdDeviceFlagIgnoreValidation": "Игнорирај ги безбедносните проверки за валидација",
+    "fwupdDeviceFlagTrusted": "Доверлив",
+    "fwupdDeviceFlagNeedsActivation": "Ажурирањето на уредот бара активирање",
+    "fwupdDeviceFlagWillDisappear": "Уредот нема повторно да се појави по ажурирањето",
+    "fwupdDeviceFlagCanVerify": "Достапна е проверка со криптографски хеш",
+    "fwupdDeviceFlagDualImage": "Уредот ги подготвува ажурирањата однапред",
+    "fwupdDeviceFlagSelfRecovery": "Уредот може да се опорави од неуспешно запишување на флеш-меморијата",
+    "fwupdDeviceFlagUsableDuringUpdate": "Уредот може да се користи за време на ажурирањето",
+    "fwupdDeviceFlagVersionCheckRequired": "Фирмверот на уредот мора да има проверка на верзијата",
+    "fwupdDeviceFlagInstallAllReleases": "Уредот мора да ги инсталира сите понудени изданија",
+    "fwupdDeviceFlagHasMultipleBranches": "Уредот поддржува префрлање на друга гранка на фирмвер",
+    "fwupdDeviceFlagBackupBeforeInstall": "Уредот ќе направи резервна копија на фирмверот пред инсталирањето",
+    "fwupdDeviceFlagWildcardInstall": "Сите уреди од ист тип ќе се ажурираат истовремено",
+    "fwupdDeviceFlagOnlyVersionUpgrade": "Дозволени се само надградби на верзијата",
+    "fwupdDeviceFlagUnreachable": "Уредот е недостапен",
+    "fwupdDeviceFlagAffectsFde": "Тајните за шифрирање на целиот диск може да станат неважечки при ажурирањето",
+    "fwupdDeviceFlagEndOfLife": "Крај на поддршката",
+    "fwupdDeviceFlagSignedPayload": "Потпишана содржина",
+    "fwupdDeviceFlagUnsignedPayload": "Непотпишана содржина",
+    "fwupdErrorInternal": "Внатрешна грешка",
+    "fwupdErrorVersionNewer": "Инсталирана е понова верзија на фирмверот",
+    "fwupdErrorVersionSame": "Инсталирана е истата верзија на фирмверот",
+    "fwupdErrorAlreadyPending": "Веќе е закажано за инсталирање офлајн",
+    "fwupdErrorAuthFailed": "Автентикацијата не успеа",
+    "fwupdErrorRead": "Читањето од уредот не успеа",
+    "fwupdErrorWrite": "Запишувањето на уредот не успеа",
+    "fwupdErrorInvalidFile": "Неважечки формат на датотека",
+    "fwupdErrorNotFound": "Не постои соодветен уред",
+    "fwupdErrorNothingToDo": "Нема што да се направи",
+    "fwupdErrorNotSupported": "Дејството не беше можно",
+    "fwupdErrorSignatureInvalid": "Потписот е неважечки",
+    "fwupdErrorAcPowerRequired": "Потребно е напојување од струја",
+    "fwupdErrorPermissionDenied": "Дозволата е одбиена",
+    "fwupdErrorBrokenSystem": "Корисникот го конфигурирал системот неисправно",
+    "fwupdErrorBatteryLevelTooLow": "Нивото на батеријата на системот е прениско",
+    "fwupdErrorNeedsUserAction": "Корисникот треба да преземе дејство за да заврши ажурирањето",
+    "fwupdErrorAuthExpired": "Автентикацијата не успеа бидејќи акредитивите истекоа",
+    "fwupdErrorUnknown": "Непозната грешка",
+    "fwupdStatusUnknown": "Непозната состојба",
+    "fwupdStatusIdle": "Неактивно",
+    "fwupdStatusLoading": "Вчитувам ресурс",
+    "fwupdStatusDecompressing": "Го распакувам фирмверот",
+    "fwupdStatusDeviceRestart": "Го рестартирам уредот",
+    "fwupdStatusDeviceWrite": "Запишувам на уред",
+    "fwupdStatusDeviceVerify": "Проверувам (читам) уред",
+    "fwupdStatusScheduling": "Закажувам офлајн ажурирање",
+    "fwupdStatusDownloading": "Се презема датотека",
+    "fwupdStatusDeviceRead": "Читам од уред",
+    "fwupdStatusDeviceErase": "Бришам уред",
+    "fwupdStatusWaitingForAuth": "Чекам автентикација",
+    "fwupdStatusDeviceBusy": "Уредот е зафатен",
+    "fwupdStatusShutdown": "Демонот се исклучува",
+    "guid": "GUID-и",
+    "installError": "Инсталирањето на фирмверот не успеа!",
+    "noDevicesFound": "Не се пронајдени уреди",
+    "ok": "Во ред",
+    "olderVersions": "Постари верзии",
+    "rebootLater": "Рестартирај подоцна",
+    "rebootNow": "Рестартирај сега",
+    "rebootConfirmMessage": "Мора да го рестартирате уредот за да заврши ажурирањето. Проверете дали уредот е приклучен на струја или целосно наполнет. Зачувајте ги датотеките пред рестартирањето за да не изгубите податоци.",
+    "rebootConfirmTitle": "Рестартирајте за да заврши ажурирањето",
+    "reinstall": "Инсталирај повторно",
+    "reinstallConfirm": "Повторно да се инсталира <b>{name}</b>, верзија <b>{current}</b>?",
+    "@reinstallConfirm": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            },
+            "current": {
+                "type": "String"
+            }
+        }
+    },
+    "showReleases": "Прикажи изданија",
+    "showUpdates": "Прикажи ажурирања",
+    "update": "Ажурирај",
+    "updateAvailable": "Достапно е ажурирање",
+    "updateChecksums": "Ажурирај контролни суми",
+    "updateChecksumsConfirm": "Да се ажурираат контролните суми на уредот <b>{name}</b>?",
+    "@updateChecksumsConfirm": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "updateChecksumsInfo": "Ова ќе ги запише тековните криптографски хешови како проверени.",
+    "updateToLatest": "Ажурирај на најновата",
+    "updateConfirm": "Да се ажурира <b>{name}</b> на верзијата <b>{version}</b>?",
+    "@updateConfirm": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            },
+            "version": {
+                "type": "String"
+            }
+        }
+    },
+    "vendor": "Производител",
+    "verifyFirmware": "Провери фирмвер",
+    "verifyFirmwareConfirm": "Да се проверат контролните суми на фирмверот на {name}?",
+    "@verifyFirmwareConfirm": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
+    "currentVersion": "Тековна верзија",
+    "minVersion": "Минимална верзија",
+    "latestVersion": "Најнова верзија",
+    "affectsFdeWarningTitle": "Без клучеви за обновување може да ги изгубите сите податоци",
+    "affectsFdeLinkLabel": "Дознај повеќе",
+    "affectsFdeTextFieldLabel": "Внесете го клучот за обновување",
+    "affectsFdeIncorrectKey": "Клучот за обновување не работи, проверете го или заменете го во Центарот за безбедност",
+    "affectsFdeWarningUbuntuFdeTitle": "Без клучот за обновување може да ги изгубите сите податоци",
+    "affectsFdeWarningOtherFdeBody": "Проверете дали имате клучеви за обновување за сите шифрирани дискови. Можеби ќе треба да ги внесете при подигнувањето по ажурирањето на фирмверот.",
+    "affectsFdeWarningUbuntuFdeBody": "На вашиот компјутер е вклучено хардверско шифрирање. Можеби ќе треба да го внесете клучот за обновување при подигнувањето по ажурирањето на фирмверот. Проверете дали имате клучеви за обновување и за сите други шифрирани дискови на овој компјутер.",
+    "affectsFdeWarningBitlockerBody": "На вашиот компјутер е вклучен BitLocker. Проверете дали имате клучеви за обновување за сите шифрирани дискови. Можеби ќе треба да ги внесете при подигнувањето по ажурирањето на фирмверот.",
+    "affectsFdeCheckbox": "Имам клучеви за обновување за сите мои шифрирани дискови",
+    "updateChecksumsSuccess": "Контролните суми се ажурирани",
+    "updateChecksumsError": "Ажурирањето на контролните суми не успеа!",
+    "verifyFirmwareSuccess": "Фирмверот е проверен",
+    "verifyFirmwareError": "Проверката на фирмверот не успеа!"
 }

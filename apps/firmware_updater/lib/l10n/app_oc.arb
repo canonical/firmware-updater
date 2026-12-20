@@ -159,5 +159,9 @@
     "affectsFdeIncorrectKey": "La clau de recuperacion fonciona pas, verificatz-la o remplaçatz-la dins lo Centre de Seguretat",
     "affectsFdeWarningOtherFdeBody": "Asseguratz-vos d'aver las claus de recuperacion per totes vòstres disques chifrats. Las vos calrà picar a l'aviada aprèp la mesa a jorn del logicial.",
     "affectsFdeWarningBitlockerBody": "BitLocker es activat sus vòstre ordenador. Asseguratz-vos de possedir las claus de recuperacion per totes los disques chifrats. Poiretz aver besonh de las intrar al lançament après la mesa a jorn del logicial intèrne.",
-    "affectsFdeWarningUbuntuFdeBody": "Lo chiframent material es activat sus vòstre ordenador. Es possible que devètz intrar vòstra clau de recuperacion a l’aviada après aver mes a jorn lo logicial. Asseguratz-vos tanben de possedir las claus de recuperacion per totes los autres disques chifrats sus aqueste ordenador."
+    "affectsFdeWarningUbuntuFdeBody": "Lo chiframent material es activat sus vòstre ordenador. Es possible que devètz intrar vòstra clau de recuperacion a l’aviada après aver mes a jorn lo logicial. Asseguratz-vos tanben de possedir las claus de recuperacion per totes los autres disques chifrats sus aqueste ordenador.",
+    "updateChecksumsSuccess": "Somas de contraròtle mesas a jorn",
+    "updateChecksumsError": "Fracàs de la mesa a jorn de las somas de contraròtle !",
+    "verifyFirmwareSuccess": "Micrologicial verificat",
+    "verifyFirmwareError": "Fracàs de verificacion del micrologicial !"
 }
